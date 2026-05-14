@@ -147,7 +147,7 @@ server {
     listen 80;
     server_name _;
 
-    root /home/ubuntu/Student-Record/frontend/dist;
+    root /home/ubuntu/CC_Student_management/frontend/dist;
     index index.html;
 
     location /api/ {
@@ -178,6 +178,10 @@ sudo systemctl restart nginx
 sudo systemctl enable nginx
 ```
 
+```
+sudo chmod o+x /home/ubuntu
+sudo chmod -R 755 /home/ubuntu/CC_Student_management
+```
 ## 10. Validate Deployment
 
 Health check:
